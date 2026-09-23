@@ -15,8 +15,7 @@
 <img width="300" height="30" src="https://64.media.tumblr.com/a43db1e911e8107f35119622df772e52/b15d23a765658ea4-3d/s500x750/b375684249759e5e0f532a71ddac97472a6f07d6.pnj"/>
 </p>
 
-  
-<p align="center">╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮</p>
+
 
 <p align="center">
 Hii I’m <b>Ozzy</b> or <b>Adrian</b>!!
@@ -30,9 +29,23 @@ I like to play and have fun
 
 <p align=“center”>Also you should totally sign my <a href="https://ozinator.atabook.org/">atabook</a>...</p>
 
-<p align="center">╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
- 
-  
+
+
+<p align="center">
+<img width="300" height="30" src="https://64.media.tumblr.com/a43db1e911e8107f35119622df772e52/b15d23a765658ea4-3d/s500x750/b375684249759e5e0f532a71ddac97472a6f07d6.pnj"/>
+</p>
+
+
+
+<p align="center">
+Ponytowners, ALWAYS <b>int</b> and <b>c+h</b> unless stated otherwise
+</p>
+
+<p align=“center”>
+I might be afk 90% of the time but you can add me on discord if you'd like. Or whisper me, though I might not see it!!
+</p>
+
+
 
 <p align="center">
 <img width="300" height="30" src="https://64.media.tumblr.com/a43db1e911e8107f35119622df772e52/b15d23a765658ea4-3d/s500x750/b375684249759e5e0f532a71ddac97472a6f07d6.pnj"/>
