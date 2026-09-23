@@ -28,6 +28,8 @@ I like to play and have fun
 
 <p align=“center”>Check out my <a href="https://rentry.co/ozinator">rentry</a> and my <a href="https://ozinator.straw.page/">strawpage</a> if you wanna learn more about me!</p>
 
+<p align=“center”>Also you should totally sign my <a href="https://ozinator.atabook.org/">atabook</a>...</p>
+
 <p align="center">╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
  
   
