@@ -23,7 +23,10 @@ Hii I’m <b>Ozzy</b> or <b>Adrian</b>!!
 </p>
 
 <p align=“center”>
-I like to play and have fun 
+I like to play and have fun
+</p>
+
+<p align=“center”>Check out my <a href="https://rentry.co/ozinator">rentry</a> and my <a href="https://ozinator.straw.page/">strawpage</a> if you wanna learn more about me!</p>
 
 <p align="center">╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
  
