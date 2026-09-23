@@ -1,16 +1,34 @@
-## Hi there 👋
+<p align="left"><i>"im a good person.</i></p>
+<p align="right"><i><a href="https://www.youtube.com/watch?v=pYOPOd7AKuY">...is this thing on?</a>"</i></p>
 
-<!--
-**ozinator/ozinator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<img width="200" height="200" src="https://files.catbox.moe/qehx3n.webp"/>
+</p>
 
-Here are some ideas to get you started:
+<div align="center">
+ 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=gldfm4w6r9ki7kd6xvsvwr1wv&cover_image=true&theme=novatorem&show_offline=false&background_color=a3e8fc&interchange=false&profanity=false&bar_color=a3e8fc&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=gldfm4w6r9ki7kd6xvsvwr1wv&redirect=true)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<p align="center">
+<img width="300" height="30" src="https://64.media.tumblr.com/a43db1e911e8107f35119622df772e52/b15d23a765658ea4-3d/s500x750/b375684249759e5e0f532a71ddac97472a6f07d6.pnj"/>
+</p>
+
+  
+<p align="center">╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮</p>
+
+<p align="center">
+Hii I’m <b>Ozzy</b> or <b>Adrian</b>!!
+</p>
+
+<p align=“center”>
+I like to play and have fun 
+
+<p align="center">╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
+ 
+  
+
+<p align="center">
+<img width="300" height="30" src="https://64.media.tumblr.com/a43db1e911e8107f35119622df772e52/b15d23a765658ea4-3d/s500x750/b375684249759e5e0f532a71ddac97472a6f07d6.pnj"/>
+</p>
