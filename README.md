@@ -37,7 +37,7 @@
 
 <details>
   <summary><b> PONYTOWN </b></summary>
-  -  c+h & int ALWAYS unless stated otherwise <br>
+  -  pls pls c+h & int ALWAYS unless stated otherwise.. c+h me now.... <br>
   -  almost always offtab, w2i <br>
   -  i love talking and playing and having fun i dont bite Ok
 </details>
