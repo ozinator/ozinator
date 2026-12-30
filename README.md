@@ -40,7 +40,7 @@
 
 <details>
   <summary><b> PONYTOWN </b></summary>
-  -  pls pls c+h & int ALWAYS unless stated otherwise.. c+h me now.... <br>
+  -  pls pls c+h+k & int ALWAYS unless stated otherwise.. c+h+k me now.... <br>
   -  almost always offtab, w2i <br>
   -  i love talking and playing and having fun i dont bite Ok
 </details>
