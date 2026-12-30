@@ -26,7 +26,7 @@
   -  transformers (tfa + mtmte) <br>
   -  ultrakill <br>
   -  chuck e cheese + showbiz pizza (history) <br>
-  -  robotics in general <br>
+  -  auraverse <br>
   -  +more
 </details>
 
