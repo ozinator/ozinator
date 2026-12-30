@@ -17,7 +17,7 @@
   -  hi im ozzy or bry(an).. im 17 (06/30) and i like ze/he/hym pronouns <br>
   -  i have audhd and really bad anxiety so it might take me a minute to warm up <br>
   -  im a system and i identify as alterhuman (therian, alienkin, +more) <br>
-  -  bryan hodukavich fictionkin
+  -  bryan hodukavich fictionkin uhmm "doubles" iwc or something 
 </details>
 
 <details>
