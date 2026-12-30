@@ -10,6 +10,8 @@
 
 <p><i> " it's time that i make like an <a href="https://www.youtube.com/watch?v=Ek127D2NjQA">apple tree</a> and leave ! " </i></p>
 
+<p> </p>
+
 <details>
   <summary><b> ABOUT ME + BYI </b></summary>
   -  hi im ozzy or bry(an).. im 17 (06/30) and i like ze/he/hym pronouns <br>
@@ -43,8 +45,6 @@
   -  i love talking and playing and having fun i dont bite Ok
 </details>
 <p> </p>
-
-![](https://komarev.com/ghpvc/?username=ozinator&color=yellow)
 
 <br clear="left"/>
 
