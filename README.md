@@ -10,8 +10,6 @@
 
 <p><i> " it's time that i make like an <a href="https://www.youtube.com/watch?v=Ek127D2NjQA">apple tree</a> and leave ! " </i></p>
 
-<p> </p>
-
 <details>
   <summary><b> ABOUT ME + BYI </b></summary>
   -  hi im ozzy or bry(an).. im 17 (06/30) and i like ze/he/hym pronouns <br>
@@ -44,7 +42,10 @@
   -  almost always offtab, w2i <br>
   -  i love talking and playing and having fun i dont bite Ok
 </details>
+
 <p> </p>
+
+<p> <a href="https://github.com/pt-everypony">PONYTOWN'S BRYAN HODUKAVICH </a> !!!! </p>
 
 <br clear="left"/>
 
