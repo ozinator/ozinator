@@ -26,7 +26,7 @@
   -  transformers (tfa + mtmte) <br>
   -  ultrakill <br>
   -  chuck e cheese + showbiz pizza (history) <br>
-  -  auraverse <br>
+  -  auraverse (horrorskunx) <br>
   -  +more
 </details>
 
