@@ -8,7 +8,9 @@
 <p> </p>
 <p> </p>
 
+<p>🐾    <a href="https://github.com/pt-everypony">ponytown's bryan hodukavich</a></p>
 <p><i> " it's time that i make like an <a href="https://www.youtube.com/watch?v=Ek127D2NjQA">apple tree</a> and leave ! " </i></p>
+
 
 <details>
   <summary><b> ABOUT ME + BYI </b></summary>
@@ -45,12 +47,10 @@
 
 <p> </p>
 
-<p> <a href="https://github.com/pt-everypony">PONYTOWN'S BRYAN HODUKAVICH </a> !!!! </p>
-
 <br clear="left"/>
 
-
 <p> </p>
+
 <p align="center">
   <img src="https://64.media.tumblr.com/542fd7a42ae41f69bb38aba1653b8cbb/6549aa010d1060a3-d8/s2048x3072/4b9336188bfe558ecb9459705c90eefe85ea8221.pnj" width="1000" />
 </p>
